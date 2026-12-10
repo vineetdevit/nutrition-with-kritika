@@ -1,3 +1,4 @@
 .git
+.env*
 index.html.txt
 README.md
